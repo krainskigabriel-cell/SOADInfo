@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOADInfo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="Card">
+        <h1>Conheça o System Of A Down</h1>
+        <div class="controls" aria-label="Controles da página">
+            <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="optionsPanel">
+                Opções
+            </button>
+        </div>
+
+        <section class="options-panel" id="optionsPanel" aria-label="Opções de conteúdo" hidden>
+            <label><input type="checkbox" value="integrantes"> Integrantes</label>
+            <label><input type="checkbox" value="discografia"> Discografia</label>
+            <label><input type="checkbox" value="links"> Links</label>
+            <label><input type="checkbox" value="curiosidades"> Curiosidades</label>
+        </section>
+
+        <div class="CardInfo" id="cardInfo">
+            <button class="info-card" data-section="principal" type="button">
+                <h2>Sobre o System Of A Down</h2>
+                <p>O System Of A Down é uma banda de metal alternativo formada em 1994 em Los Angeles, Califórnia.</p>
+                <p>O grupo é conhecido por suas letras politicamente engajadas e seu estilo musical único, que combina elementos de metal, rock e música tradicional armênia.</p>
+                <p>Alguns dos álbuns mais famosos da banda incluem "Toxicity", "Mezmerize" e "Hypnotize".</p>
+                <p>O System Of A Down também é conhecido por seu ativismo político, abordando questões como genocídio, guerra e direitos humanos em suas músicas e declarações públicas.</p>
+            </button>
+            <button class="info-card" data-section="integrantes" type="button" hidden>
+                <h2>Integrantes</h2>
+                <p>Serj Tankian - Vocalista</p>
+                <p>Daron Malakian - Guitarrista e Vocalista</p>
+                <p>Shavo Odadjian - Baixista</p>
+                <p>John Dolmayan - Baterista</p>
+            </button>
+            <button class="info-card" data-section="discografia" type="button" hidden>
+                <h2>Discografia</h2>
+                <p>System Of A Down (1998)</p>
+                <p>Toxicity (2001)</p>
+                <p>Steal This Album! (2002)</p>
+                <p>Mezmerize (2005)</p>
+                <p>Hypnotize (2005)</p>
+            </button>
+            <button class="info-card" data-section="curiosidades" type="button" hidden>
+                <h2>Curiosidades</h2>
+                <p>O nome da banda foi inspirado em um poema escrito por Daron Malakian, que descrevia a destruição causada pelo regime comunista na Armênia.</p>
+                <p>O System Of A Down já recebeu indicações ao Grammy e ganhou o prêmio de Melhor Performance de Hard Rock em 2006.</p>
+                <p>A banda entrou em hiato em 2006, mas se reuniu em 2010 para uma série de shows ao redor do mundo.</p>
+            </button>
+            <button class="info-card" data-section="links" type="button" hidden>
+                <h2>Links</h2>
+                <p><a href="https://www.systemofadown.com/" target="_blank">Site Oficial</a></p>
+                <p><a href="https://www.youtube.com/user/systemofadown" target="_blank">Canal Oficial no YouTube</a></p>
+                <p><a href="https://www.instagram.com/systemofadown/" target="_blank">Instagram Oficial</a></p>
+            </button>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
